@@ -1,0 +1,6 @@
+path: C:\Users\Админ\OneDrive\Рабочий стол\study\YOLOv8\satellite.v1i.yolov8(1)
+train: train\images
+val: train\images
+
+names:
+    0: satellite
